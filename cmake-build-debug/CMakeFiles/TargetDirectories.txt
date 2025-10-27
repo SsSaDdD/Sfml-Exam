@@ -1,0 +1,3 @@
+/Users/aleksandrholin/folders/Cpp/SfmlExam/cmake-build-debug/CMakeFiles/sfml_app.dir
+/Users/aleksandrholin/folders/Cpp/SfmlExam/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/aleksandrholin/folders/Cpp/SfmlExam/cmake-build-debug/CMakeFiles/rebuild_cache.dir
